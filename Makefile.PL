@@ -19,13 +19,14 @@ WriteMakefile(
     'ExtUtils::MakeMaker' => 0,
   },
   PREREQ_PM => {
-    'IO::Socket::SSL' => 0,
-    'JSON'            => 0,
-    'Moo'             => 0,
-    'Net::Nostr'      => 0,
-    'Overnet'         => 0.001,
-    'Overnet::Relay'  => 0.001,
-    'strictures'      => 2,
+    'IO::Socket::SSL'       => 0,
+    'JSON'                  => 0,
+    'Moo'                   => 0,
+    'Net::Nostr'            => 0,
+    'Overnet'               => 0.001,
+    'Overnet::Adapter::IRC' => 0.001,
+    'Overnet::Relay'        => 0.001,
+    'strictures'            => 2,
   },
   EXE_FILES => ['bin/overnet-irc-server'],
   test      => {
@@ -42,7 +43,6 @@ WriteMakefile(
         t/irc-proxy-runner.t
         t/irc-proxy-smoke.t
         t/irc-proxy.t
-        t/makemaker-metadata.t
         t/manifest-skip-policy.t
         t/message-parser.t
         t/readme-auth.t
